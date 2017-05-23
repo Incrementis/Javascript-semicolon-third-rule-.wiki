@@ -30,7 +30,7 @@ The user interaction part, after using the default input value, could looks like
 
 ![ERROR: No image found!](https://github.com/Incrementis/Javascript-semicolon-third-rule-/blob/master/wiki_images/Figure1.jpg)
 
-The _**string**_ splitting is realized with a bodiless while loop as seen in the second example.
+The _**string**_ splitting is realized with a bodiless _**while**_ loop as seen in the second example.
 
 The colored areas are just for a better readability in the wiki and are not part of the content. To use the project just download the files and execute "**index.html**". Note that all files should be placed in the same folder so that the functionality of the code is guaranteed.
 
