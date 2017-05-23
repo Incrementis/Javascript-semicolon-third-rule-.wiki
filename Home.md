@@ -17,6 +17,8 @@ for(var i = 0 i < 2 i++)
     /*Do something*/
 }
 ```
-There is an issue here which is the lack of knowledge from my side, why exactly the seperation in a for loop is made with semicolons! If you at any rate know some explanation or better a valid source, please post it under the section Issues in this github project!Thank you very much!
+There is an issue here which is the lack of knowledge from my side, why exactly the seperation in a for loop is made with semicolons! If you at any rate know some explanation or better a valid source, please post it under the section [**Issues**](https://github.com/Incrementis/Javascript-semicolon-third-rule-/issues/1) in this github project!Thank you very much!
+
+
 
 STILL IN WORK!
