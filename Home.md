@@ -19,7 +19,7 @@ for(var i = 0 i < 2 i++)
 ```
 There is an issue here which is the lack of knowledge from my side, why exactly the seperation in a for loop is made with semicolons! If you at any rate know some explanation or better a valid source, please post it under the section [**Issues**](https://github.com/Incrementis/Javascript-semicolon-third-rule-/issues/1) in this github project!Thank you very much!
 
-Another example is the _**while**_ loop specificially found in the file "rule.js":
+Another example is the _**while**_ loop specificially found in the file "**rule.js**":
 ```javascript
 //No parse error even without a body, but will not work without a semicolon
 while(split(i++));
