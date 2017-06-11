@@ -26,7 +26,7 @@ while(split(i++));
 ```
 
 ## Content
-The user interaction part, after using the default input value, could looks like the content as seen below by starting "**index.html**" in a web browser.
+The user interaction part, after using the default input value, could look like the content as seen below by starting "**index.html**" in a web browser.
 
 ![ERROR: No image found!](https://github.com/Incrementis/Javascript-semicolon-third-rule-/blob/master/wiki_images/Figure1.jpg)
 
